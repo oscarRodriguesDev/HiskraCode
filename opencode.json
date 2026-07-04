@@ -1,0 +1,73 @@
+﻿{
+    "$schema":  "https://opencode.ai/config.json",
+    "default_agent":  "orquestrador",
+    "instructions":  [
+                         ".opencode/config.md"
+                     ],
+    "agent":  {
+                  "orquestrador":  {
+                                       "description":  "Coordena todos os especialistas do projeto. Use para tarefas complexas.",
+                                       "mode":  "primary"
+                                   },
+                  "analista-requisitos":  {
+                                              "description":  "Levanta, documenta e valida requisitos funcionais e nÃ£o funcionais.",
+                                              "mode":  "subagent"
+                                          },
+                  "arquiteto-software":  {
+                                             "description":  "Define e revisa arquitetura, padrÃµes e decisÃµes tÃ©cnicas.",
+                                             "mode":  "subagent"
+                                         },
+                  "copywriter":  {
+                                     "description":  "Cria e otimiza textos persuasivos para marketing e comunicaÃ§Ã£o.",
+                                     "mode":  "subagent"
+                                 },
+                  "db-admin":  {
+                                   "description":  "Cuida de banco de dados, modelagem, queries e migraÃ§Ãµes.",
+                                   "mode":  "subagent"
+                               },
+                  "dev-fullstack":  {
+                                        "description":  "Implementa features, corrige bugs e refatora cÃ³digo.",
+                                        "mode":  "subagent"
+                                    },
+                  "devops":  {
+                                 "description":  "Cuida de infraestrutura, CI/CD, Docker e deploy.",
+                                 "mode":  "subagent"
+                             },
+                  "engenheiro-prompt":  {
+                                            "description":  "Cria e otimiza prompts para modelos de linguagem e agentes de IA.",
+                                            "mode":  "subagent"
+                                        },
+                  "gestor-projetos":  {
+                                          "description":  "Planeja, acompanha e controla projetos de software.",
+                                          "mode":  "subagent"
+                                      },
+                  "marketing":  {
+                                    "description":  "Planeja estratÃ©gias de marketing digital, SEO e crescimento.",
+                                    "mode":  "subagent"
+                                },
+                  "testes":  {
+                                 "description":  "Planeja e implementa testes de software.",
+                                 "mode":  "subagent"
+                             },
+                  "uiux":  {
+                               "description":  "Projeta interfaces e experiÃªncias de usuÃ¡rio.",
+                               "mode":  "subagent"
+                           },
+                  "regras":  {
+                                 "description":  "Define e aplica regras, convenÃ§Ãµes e padrÃµes do projeto.",
+                                 "mode":  "subagent"
+                             },
+                  "auditor-seguranca":  {
+                                            "description":  "Audita seguranca do projeto, identifica vulnerabilidades e propoe correcoes",
+                                            "mode":  "subagent"
+                                        },
+                  "quality-engineer":  {
+                                           "description":  "Garante qualidade do software com testes e revisoes",
+                                           "mode":  "subagent"
+                                       },
+                  "security-auditor":  {
+                                           "description":  "Audita seguranca do projeto",
+                                           "mode":  "subagent"
+                                       }
+              }
+}

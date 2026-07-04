@@ -1,0 +1,22 @@
+# ── Dependências ──
+node_modules/
+.bun/
+
+# ── Tudo vem do pacote hiskra-code ──
+.opencode/
+AGENTS.md
+prompt-guia-opencode.md
+create-opencode.ps1
+
+# ── Ambiente e secrets ──
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+*.cert
+
+# ── Sistema ──
+.DS_Store
+Thumbs.db
+*.log
